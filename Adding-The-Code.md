@@ -1,6 +1,6 @@
 # Adding The Code
 
-Okay now that you have your project set up we can get coding. In your project right click and "Create new Class" and name it, and the package to what ever you want, usually like a backwards URL `com.mycompany.myapp` what ever you want. I'm going to name mine "FlatPixelTest".
+Okay now that you have your project set up we can get coding. In your project right click and "Create new Class" and name it, and the package to what ever you want, usually like a backwards URL `com.mycompany.myapp`. I'm going to name mine "FlatPixelTest".
 
 This is not a Java Tutorial so i'm not gonna explain Inheritance or class extensions if you need help with that, a Google search is gonna be your best friend.
 
