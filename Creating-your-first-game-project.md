@@ -37,6 +37,8 @@ Click on the projects tab and then "Add"
 ![Project Import](https://i.imgur.com/stV5pQy.png)
 
 Then Click on "Flat Pixel"
+
+
 ![Click on Flat Pixel](https://i.imgur.com/X10qXdk.png)
 
 After that, click okay, then you should be set! Just Click "Apply and Close"
