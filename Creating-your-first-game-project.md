@@ -33,10 +33,10 @@ _optional: can just compile, and here's how you do that: [Exporting A Jar](https
 
 Now that the project is set up we need access to the natives we now need to add the code from the parent directory.
 
-- Click on the projects tab and then "Add"
+Click on the projects tab and then "Add"
 ![Project Import](https://i.imgur.com/stV5pQy.png)
 
-- Then Click on "Flat Pixel"
+Then Click on "Flat Pixel"
 ![Click on Flat Pixel](https://i.imgur.com/X10qXdk.png)
 
 After that, click okay, then you should be set! Just Click "Apply and Close"
