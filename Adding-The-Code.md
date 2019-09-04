@@ -70,7 +70,7 @@ arg2.drawString("Hello, World from FlatPixel",30,30);
 
 Random will need to be imported.
 
-Now you can go ahead and press the run button but you will not be able to find your class.
+Now you can go ahead and press the run button but Eclipse will not be able to find your class.
 Because we have not made a main method or **__Entry Point__**
 
 So go ahead and create a main method in your TemplateGame class.
